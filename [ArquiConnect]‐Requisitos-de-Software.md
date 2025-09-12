@@ -1,5 +1,6 @@
 ### StakeHolders
-Os stakeHolders se divem em 3 grupos:
+Os stakeHolders se dividem em 3 grupos:
+
 - Profissionais que querem ser contratados: nesse caso temos como exemplos os arquitetos e Engenheiros. São usuarios com o interesse de encontrar projetos na sua área de especialização,apresentar portfólio e aumentar a visibilidade profissional.
 
 - Empresas interessadas em contratar: nesse caso temos como exemplo Construtoras e Imobiliárias. São empresas com interesse em ter acesso a uma rede de profissionais especializados para diferentes fases de obra.

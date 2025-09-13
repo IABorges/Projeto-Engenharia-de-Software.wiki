@@ -1,11 +1,11 @@
 ### StakeHolders
 Os stakeHolders se dividem em 3 grupos:
 
-- Profissionais que querem ser contratados: nesse caso temos como exemplos os arquitetos e Engenheiros. São usuarios com o interesse de encontrar projetos na sua área de especialização,apresentar portfólio e aumentar a visibilidade profissional.
+- Profissionais que desejam ser contratados: incluem, por exemplo, arquitetos e engenheiros. Esses usuários têm interesse em encontrar projetos alinhados à sua área de especialização, apresentar seu portfólio e ampliar sua visibilidade profissional.
 
-- Empresas interessadas em contratar: nesse caso temos como exemplo Construtoras e Imobiliárias. São empresas com interesse em ter acesso a uma rede de profissionais especializados para diferentes fases de obra.
+- Empresas interessadas em contratar: como construtoras e imobiliárias. Esses usuários buscam acesso a uma rede de profissionais especializados que possam atuar em diferentes etapas de uma obra.
 
-- Pessoas interessadas em reformas, nesse caso temos como exemplo Pessoas Comuns Micro empresas. Este caso é especial pois por mais que seja quase igual ao de construtoras e imobiliarias, pessoas comuns e Micro empresas tem situações diferetnes de uma Construtora ou Imobiliária. São usuarios com interesse em ter acesso a uma rede de profissionais mais acessivel e com especializações diferentes para tarefas comuns\banais.
+- Pessoas interessadas em reformas: englobam pessoas comuns e microempresas. Esse caso é particular, pois, embora se assemelhe ao de construtoras e imobiliárias, apresenta necessidades distintas. Esses usuários buscam profissionais mais acessíveis, com especializações voltadas a demandas cotidianas ou de menor escala.
 
 ### Requisitos Funcionais
 - RF01 – O sistema deve permitir cadastro de profissionais com os dados pessoais (nome, email, senha, endereço, telefone, biografia, valor/hora, portifólio, CPF/CNPJ )

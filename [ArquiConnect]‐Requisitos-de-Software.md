@@ -90,3 +90,7 @@ de propostas. (RF11)
 em um acordo diante a entrega final. (RF06)
 
 - RN11 - O sistema deve permitir que usuários recuperem ou redefinam sua senha com validação por e-mail. (RNF01)
+
+### Diagrama de casos de uso
+
+<img width="665" height="862" alt="EngSoft drawio" src="https://github.com/user-attachments/assets/a5f1a9cf-73c7-4b5d-8b5c-b66499126464" />

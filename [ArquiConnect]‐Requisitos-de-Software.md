@@ -93,4 +93,5 @@ em um acordo diante a entrega final. (RF06)
 
 ### Diagrama de casos de uso
 
-<img width="665" height="862" alt="EngSoft drawio" src="https://github.com/user-attachments/assets/a5f1a9cf-73c7-4b5d-8b5c-b66499126464" />
+<img width="665" height="971" alt="EngSoft drawio" src="https://github.com/user-attachments/assets/4163ccd0-0427-4f90-8393-860a6cdcf467" />
+
